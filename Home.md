@@ -1,0 +1,1 @@
+Welcome to the Sitefinity-External-STS-Integration wiki!
