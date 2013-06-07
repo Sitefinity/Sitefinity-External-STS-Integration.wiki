@@ -15,3 +15,5 @@ The project contains the following files:
 * **oAuthLoginDesigner.js** - The login form widget designer client-side code.
 
 * **oAuthLoginDesignerTemplate.ascx** - the login form widget designer layout template.
+
+[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
