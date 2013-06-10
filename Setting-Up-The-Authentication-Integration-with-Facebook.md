@@ -44,7 +44,7 @@ Part 2: Setting Up The Sitefinity Facebook Login
 ![Install a module](http://img209.imageshack.us/img209/5575/installamodule.png)
 
 1. Fill the form as shown below, and click Save:  
-**Name:** OauthExternalAuthentication
+**Name:** OauthExternalAuthentication  
 **Type:** OauthExternalAuthentication.OAuthAuthenticationModule, OauthExternalAuthentication  
 ![](http://img812.imageshack.us/img812/2510/filldata.png)
 
