@@ -1,4 +1,10 @@
-This example tutorial explains how to create a Facebook application in order to integrate the authentication process with Facebook.
+This example tutorial explains how to create a Facebook application in order to integrate the authentication process with Facebook:
+
+* [Part 1: Setting Up a Facebook Application](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook#part-1-setting-up-a-facebook-application)
+* [Part 2: Setting Up The Sitefinity Facebook Login](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook#part-2-setting-up-the-sitefinity-facebook-login-)
+* [Part 3: Testing the setup](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook#part-3-testing-the-setup)
+
+
 
 Part 1: Setting Up a Facebook Application
 ---
