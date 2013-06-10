@@ -49,16 +49,18 @@ Part 2: Setting Up The Sitefinity Facebook Login
 ![](http://img812.imageshack.us/img812/2510/filldata.png)
 
 1. Open your web.config file, which is located in the application's root folder and add the following keys:  
-```xml
+
+```XML
 ...
 <appSettings>
     ...
     <add key="FacebookAppId" value="xxxxxxxxxxxxxxx"/>
     <add key="FacebookAppSecret" value="xxxxxxxxxxxxxx"/>
     ...
- </appSettings> 
+</appSettings> 
 ...
 ```  
+
 Use the values that you saved on Step #5 of "Setting Up a Facebook Application" above.
 
 1. Create 2 pages : Login Page and Landing Page   
