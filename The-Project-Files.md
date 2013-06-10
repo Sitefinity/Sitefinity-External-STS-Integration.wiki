@@ -16,4 +16,4 @@ The project contains the following files:
 
 * **oAuthLoginDesignerTemplate.ascx** - the login form widget designer layout template.
 
-[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
