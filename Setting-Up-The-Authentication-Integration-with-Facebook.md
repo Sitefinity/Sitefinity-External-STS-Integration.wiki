@@ -4,7 +4,7 @@ This example tutorial explains how to create a Facebook application in order to 
 * [Part 2: Setting Up The Sitefinity Facebook Login](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook#part-2-setting-up-the-sitefinity-facebook-login-)
 * [Part 3: Testing the setup](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook#part-3-testing-the-setup)
 
-
+[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
 
 Part 1: Setting Up a Facebook Application
 ---
@@ -94,4 +94,4 @@ Part 3: Testing the setup
 ![](http://img29.imageshack.us/img29/5421/fillprofilesettings.png)
 
 
-[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
