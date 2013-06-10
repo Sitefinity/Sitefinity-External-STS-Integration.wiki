@@ -5,4 +5,4 @@ The handler checks if the user is authenticated. If the user is not authenticate
 When the external authentication provider authenticates the user it redirects back to the application, and includes the authenticated user token. If the user is authenticated for the first time, a matching user in Sitefinity is created.
 
 
-[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
