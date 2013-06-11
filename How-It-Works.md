@@ -17,8 +17,8 @@ In the ```install``` method, which is invoked only one time during the first ini
    In the ```initialize``` method of the module, the Facebook open-authentication provider is registered. The Facebook application id and secret-key are obtained from the **web.config**, and passed to that provider. Sitefinity's default authentication handler is replaced with *OAuthAuthenticationHttpHandler*.
 
 * The login widget-designer consists of:   
-    **oAuthLoginDesigner.cs   **   
-    **oAuthLoginDesigner.js   **   
+    **oAuthLoginDesigner.cs**   
+    **oAuthLoginDesigner.js**   
     **oAuthLoginDesignerTemplate.ascx**   
 It contains only a page selector, for the setting a landing page when the user logs-in for the first time. 
 
@@ -36,7 +36,7 @@ It subscribes to the click events of **OauthLoginForm.ascx**, and redirects to t
     If the user is not authenticated, it sends the login form back to the client.     
     In case that the user is not authenticated and the open authentication provider is specified in the query string, it redirects the request to the provider. 
 
-This is the sequence diagram of the process:
+This is the sequence diagram of the process:    
 ![](http://img812.imageshack.us/img812/7435/diagramx.png)
 
 [< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
