@@ -11,4 +11,5 @@ This example project uses [Facebook](http://www.facebook.com) as an external [ST
 
 * [How it works](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-It-Works)
 * [Setting up the authentication integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook)
+* [Adding Google authentication to the login widget](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Adding-Google-Authentication-Login) 
 * [The project files](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/The-Project-Files)
