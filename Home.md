@@ -11,5 +11,6 @@ We've also included a quick tutorial for integrating with Google on the "[Adding
 **See More:**
 
 * [How it works](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-It-Works)
+* [Setting up the OauthExternalAuthentication project with your Sitefinity instacne](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-up-the-OauthExternalAuthentication-project-with-your-Sitefinity-instacne)
 * [Setting up the authentication integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook)
 * [Adding Google authentication to the login widget](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Adding-Google-Authentication-Login) 
