@@ -1,3 +1,5 @@
+[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+
 To use the OauthExternalAuthentication:
 
 1. Add the project OauthExternalAuthentication.csproj to your solution next to the SitefinityWebApp project.
