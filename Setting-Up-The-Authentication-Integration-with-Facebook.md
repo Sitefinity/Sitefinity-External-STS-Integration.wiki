@@ -1,3 +1,5 @@
+The OAuthAuthenticationModule registers now a config section (OAEConfig) in its initialization process. This makes it easy to configure the provider's parameters for Google, Facebook and Amazon external login.
+
 This example tutorial explains how to create a Facebook application in order to integrate the authentication process with Facebook:
 
 * [Part 1: Setting Up a Facebook Application](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook#part-1-setting-up-a-facebook-application)
