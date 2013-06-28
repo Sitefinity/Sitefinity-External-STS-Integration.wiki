@@ -14,6 +14,17 @@ Telerik.OpenAccess
   
 1. Add a reference to the OauthExternalAuthentication to your SitefinityWebApp project and rebuild the entire solution.
 
+1. On Sitefinity's backend and navigate to *Administration* > *Modules and Services*  
+![Modules and Services](http://img515.imageshack.us/img515/7585/modulesandservices.png)
+
+1. Click *Install a module*
+![Install a module](http://img209.imageshack.us/img209/5575/installamodule.png)
+
+1. Fill the form as shown below, and click Save:  
+**Name:** OauthExternalAuthentication  
+**Type:** OauthExternalAuthentication.OAuthAuthenticationModule, OauthExternalAuthentication  
+![](http://img812.imageshack.us/img812/2510/filldata.png)
+
 1. The OAuthAuthenticationModule registers now a config section (OAEConfig) in its initialization process. This makes it easy to configure the provider's parameters.  
   
  In order to set a Facebook application and obtain a relevant ID and secret key, follow the instructions on the [Setting Up The Authentication Integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook/) page.     
@@ -24,15 +35,5 @@ To enable Google's login on the sample's widget, check the *Enable Google Plus* 
 To enable Amazon's login on the sample's widget, fill in your application ID and secret key in their respective fields.  
 ![](http://img42.imageshack.us/img42/133/31co.png)
 
-1. Go back to Sitefinity's backend and navigate to *Administration* > *Modules and Services*  
-![Modules and Services](http://img515.imageshack.us/img515/7585/modulesandservices.png)
-
-1. Click *Install a module*
-![Install a module](http://img209.imageshack.us/img209/5575/installamodule.png)
-
-1. Fill the form as shown below, and click Save:  
-**Name:** OauthExternalAuthentication  
-**Type:** OauthExternalAuthentication.OAuthAuthenticationModule, OauthExternalAuthentication  
-![](http://img812.imageshack.us/img812/2510/filldata.png)
 
 [< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
