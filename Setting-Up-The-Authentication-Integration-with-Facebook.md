@@ -31,36 +31,7 @@ When the test is done, you need to disable this Sandbox. Then your application w
 Part 2: Setting Up The Sitefinity Facebook Login 
 ---
 
-1. [Download the source code](https://github.com/Sitefinity/Sitefinity-External-STS-Integration) and build it.
-
-1. Copy the built assemblies to the Sitefnity application's bin folder. 
-
-1. Login to sitefinity's backend.
-
-1. Navigate to Modules and Services  
-![Modules and Services](http://img515.imageshack.us/img515/7585/modulesandservices.png)
-
-1. Click Install a module
-![Install a module](http://img209.imageshack.us/img209/5575/installamodule.png)
-
-1. Fill the form as shown below, and click Save:  
-**Name:** OauthExternalAuthentication  
-**Type:** OauthExternalAuthentication.OAuthAuthenticationModule, OauthExternalAuthentication  
-![](http://img812.imageshack.us/img812/2510/filldata.png)
-
-1. Open your web.config file, which is located in the application's root folder and add the following keys:  
-
-```XML
-...
-<appSettings>
-    ...
-    <add key="FacebookAppId" value="xxxxxxxxxxxxxxx"/>
-    <add key="FacebookAppSecret" value="xxxxxxxxxxxxxx"/>
-    ...
-</appSettings> 
-...
-```  
-
+1. Follow the instructions on the [How to integrate the OauthExternalAuthentication project with your Sitefinity instacne](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-to-integrate-the-OauthExternalAuthentication-project-with-your-Sitefinity-instacne) page.  
 Use the values that you saved on Step #5 of "Setting Up a Facebook Application" above.
 
 1. Create 2 pages : Login Page and Landing Page   
@@ -85,7 +56,7 @@ Part 3: Testing the setup
 ---
 
 1. Open the Login Page.  
-![](http://img515.imageshack.us/img515/2708/loginpage.png)
+![](https://a248.e.akamai.net/camo.github.com/aa715c0caf91b55e57baf8655225b6a6c25023a3/687474703a2f2f696d6739302e696d616765736861636b2e75732f696d6739302f313435382f3875762e706e67)
 
 1. Click on the Facebook link. You will be redirected to Facebook.  
 ![](http://img191.imageshack.us/img191/2679/redirtofb.png)
