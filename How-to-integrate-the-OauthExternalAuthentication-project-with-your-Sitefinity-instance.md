@@ -10,22 +10,22 @@ Telerik.Sitefinity.Model
 Telerik.OpenAccess
 
 1. Using NuGet Packages manager (right-click the project in the Solution Explorer and select "Manage NuGetPackages..."), add the following packages to your project:   
-![](http://img11.imageshack.us/img11/1323/c86j.png)  
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/ManagePackages.png)  
 [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/)   
 [Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/)  
   
 1. Add a reference to the OauthExternalAuthentication to your SitefinityWebApp project and rebuild the entire solution.
 
 1. On Sitefinity's backend and navigate to *Administration* > *Modules and Services*  
-![Modules and Services](http://img515.imageshack.us/img515/7585/modulesandservices.png)
+![Modules and Services](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs1.png)
 
-1. Click *Install a module*
-![Install a module](http://img209.imageshack.us/img209/5575/installamodule.png)
+1. Click *Install a module*  
+![Install a module](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs2.png)
 
 1. Fill the form as shown below, and click Save:  
 **Name:** OauthExternalAuthentication  
 **Type:** OauthExternalAuthentication.OAuthAuthenticationModule, OauthExternalAuthentication  
-![](http://img812.imageshack.us/img812/2510/filldata.png)
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/FacebookApp07.png)
 
 1. The OAuthAuthenticationModule registers now a config section (OAEConfig) in its initialization process. This makes it easy to configure the provider's parameters.  
   
@@ -34,8 +34,8 @@ Telerik.OpenAccess
  Log into Sitefinity's backend with an administrator's account and navigate to *Adminitration* > *Settings* > *Advanced*. Scroll down the tree to *OAE* and fill the relevant parameters:   
 To enable Facebook's login on the sample's widget, fill in your application ID and secret key in their respective fields.  
 To enable Google's login on the sample's widget, check the *Enable Google Plus* checkbox.  
-To enable Amazon's login on the sample's widget, fill in your application ID and secret key in their respective fields.  
-![](http://img42.imageshack.us/img42/133/31co.png)
+To enable Amazon's login on the sample's widget, fill in your application ID and secret key in their respective fields.
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/OaeSettings.png)
 
 
 [< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
