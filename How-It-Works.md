@@ -37,6 +37,6 @@ It subscribes to the click events of **OauthLoginForm.ascx**, and redirects to t
     In case that the user is not authenticated and the open authentication provider is specified in the query string, it redirects the request to the provider. 
 
 This is the sequence diagram of the process:    
-![](http://img812.imageshack.us/img812/7435/diagramx.png)
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/HowItWorks.png)
 
 [< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
