@@ -1,4 +1,4 @@
-[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How to integrate the OauthExternalAuthentication project with your Sitefinity instance
 
 To use the OauthExternalAuthentication:
 
@@ -39,4 +39,4 @@ To enable Amazon's login on the sample's widget, fill in your application ID and
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/OaeSettings.png)
 
 
-[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[< Back home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
