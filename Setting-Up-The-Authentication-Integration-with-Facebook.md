@@ -33,7 +33,7 @@ When the test is done, you need to disable this Sandbox. Then your application w
 Part 2: Setting Up The Sitefinity Facebook Login 
 ---
 
-1. Follow the instructions on the [How to integrate the OauthExternalAuthentication project with your Sitefinity instacne](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-to-integrate-the-OauthExternalAuthentication-project-with-your-Sitefinity-instacne) page.  
+1. Follow the instructions on the [How to integrate the OauthExternalAuthentication project with your Sitefinity instacne](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-to-integrate-the-OauthExternalAuthentication-project-with-your-Sitefinity-instance) page.  
 Use the values that you saved on Step #5 of "Setting Up a Facebook Application" above.
 
 1. Create 2 pages : Login Page and Landing Page   
