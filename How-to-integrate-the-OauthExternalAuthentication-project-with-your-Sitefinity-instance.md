@@ -1,4 +1,4 @@
-[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How to integrate the OauthExternalAuthentication project with your Sitefinity instance
+> [Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How to integrate the OauthExternalAuthentication project with your Sitefinity instance
 
 To use the OauthExternalAuthentication:
 
