@@ -58,7 +58,7 @@ Part 3: Testing the setup
 ---
 
 1. Open the Login Page.  
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/FacebookApp12.png)
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/LoginForm.png)
 
 1. Click on the Facebook link. You will be redirected to Facebook.  
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/FacebookApp13.png)
