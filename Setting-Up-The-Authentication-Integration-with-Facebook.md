@@ -34,7 +34,10 @@ Part 2: Setting Up The Sitefinity Facebook Login
 ---
 
 1. Follow the instructions on the [How to integrate the OauthExternalAuthentication project with your Sitefinity instacne](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-to-integrate-the-OauthExternalAuthentication-project-with-your-Sitefinity-instance) page.  
-Use the values that you saved on Step #5 of "Setting Up a Facebook Application" above.
+Use the values that you saved on Step #5 of "Setting Up a Facebook Application" above.    
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/OaeSettings.png)
+
+1. Restart your Sitefinity application.
 
 1. Create 2 pages : Login Page and Landing Page   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/FacebookApp08.png)
