@@ -1,3 +1,5 @@
+[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How It Works
+
 The Base Scenario
 --- 
 Clicking the Facebook link on the login widget is handled with JavaScript: it adds the open authentication provider id to the query string parameters and redirects to the wrapped Sitefinity internal authentication handler. 
@@ -39,4 +41,4 @@ It subscribes to the click events of **OauthLoginForm.ascx**, and redirects to t
 This is the sequence diagram of the process:    
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/HowItWorks.png)
 
-[< Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[< Back Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
