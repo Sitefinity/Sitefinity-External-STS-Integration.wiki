@@ -14,10 +14,11 @@ This example tutorial explains how to add Amazon authentication (which has a bui
 1. Fill the form
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/RegisterAmazonApp2.png)
 
-1. Modify the Web Settings. The allowed Return URLs should be:   {your_host_address}/Sitefinity/Authenticate/SWT   
+1. Modify the Web Settings. The allowed Return URLs should be:   
+{your_host_address}/Sitefinity/Authenticate/SWT   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/RegisterAmazonApp3.png)    
 
-1. Log into Sitefinity's backend with an administrator's account and navigate to *Adminitration* > *Settings* > *Advanced*. Scroll down the tree to *OAE*. To enable Google's login on the sample's widget, Fill in your Amazon application ID and secret key.   
+1. Log into Sitefinity's backend with an administrator's account and navigate to *Adminitration* > *Settings* > *Advanced*. Scroll down the tree to *OAE*. To enable Amazon's login on the sample's widget, Fill in your Amazon application ID and secret key.   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/RegisterAmazonAppOaeSettings.png)
 
 1. Restart your Sitefinity application.
