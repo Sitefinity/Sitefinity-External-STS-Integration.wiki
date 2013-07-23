@@ -7,7 +7,7 @@ This [OpenAuthentication](https://nuget.org/packages/DotNetOpenAuth.AspNet) exte
 This example project uses [Facebook](http://www.facebook.com), [Google](http://www.google.com) and [Amazon](http://www.amazon.com) an external [STS](http://en.wikipedia.org/wiki/Security_Token_Service) providers. For more specific info about setting up a Facebook application to be used as an STS, jump to the "[Setting up the authentication integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook)" page.  
 We've also included a quick tutorial for integrating with Google on the "[Adding Google authentication to the login widget](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Adding-Google-Authentication-Login)" page.
 
-![](http://img90.imageshack.us/img90/1458/8uv.png)   
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/LoginForm.png)   
 *The login control with its alternative login buttons* 
 
 **See More:**
