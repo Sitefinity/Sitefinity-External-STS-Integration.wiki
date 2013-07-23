@@ -7,7 +7,7 @@ This example tutorial explains how to add Google authentication (which has a bui
 1. Log into Sitefinity's backend with an administrator's account and navigate to *Adminitration* > *Settings* > *Advanced*. Scroll down the tree to *OAE*. To enable Google's login on the sample's widget, check the Enable Google Plus checkbox.
 
 1. Navigate to Login Page and click on the **google** link:  
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/GoogleLink1.png)   
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/LoginForm.png)   
 You will be redirected to google plus.
 
 1. Sign in   
