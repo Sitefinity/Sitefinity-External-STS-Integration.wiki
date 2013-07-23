@@ -11,9 +11,9 @@ Telerik.OpenAccess
 
 1. First make sure your solution is saved.  
 Using NuGet Packages manager (right-click the project in the Solution Explorer and select "Manage NuGetPackages..."), add the following packages to your project (the NuGet packages should be added to **both projects:** OauthExternalAuthentication and SitefinityWebApp):   
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/ManagePackages.png)  
 [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/)   
-[Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/)  
+[Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/)   
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/ManagePackages.png)  
   
 1. Add a reference to the OauthExternalAuthentication to your SitefinityWebApp project and rebuild the entire solution.
 
