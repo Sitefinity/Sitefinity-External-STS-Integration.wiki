@@ -10,6 +10,8 @@ This example tutorial explains how to add Google authentication (which has a bui
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/LoginForm.png)   
 You will be redirected to google plus.
 
+1. Restart your Sitefinity application.
+
 1. Sign in   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/GoogleLink2.png)
 
