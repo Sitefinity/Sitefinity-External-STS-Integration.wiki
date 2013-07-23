@@ -1,4 +1,4 @@
-[Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How It Works
+> [Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How It Works
 
 The Base Scenario
 --- 
@@ -41,4 +41,4 @@ It subscribes to the click events of **OauthLoginForm.ascx**, and redirects to t
 This is the sequence diagram of the process:    
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/HowItWorks.png)
 
-[< Back Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
+[< Back home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
