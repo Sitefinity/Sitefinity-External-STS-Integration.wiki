@@ -9,7 +9,8 @@ Telerik.Sitefinity
 Telerik.Sitefinity.Model  
 Telerik.OpenAccess
 
-1. Using NuGet Packages manager (right-click the project in the Solution Explorer and select "Manage NuGetPackages..."), add the following packages to your project:   
+1. First make sure your solution is saved.  
+Using NuGet Packages manager (right-click the project in the Solution Explorer and select "Manage NuGetPackages..."), add the following packages to your project (the NuGet packages should be added to **both projects:** OauthExternalAuthentication and SitefinityWebApp):   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/ManagePackages.png)  
 [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/)   
 [Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/)  
