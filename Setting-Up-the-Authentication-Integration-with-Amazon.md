@@ -1,3 +1,5 @@
+>  [Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / Setting Up the Authentication Integration with Amazon
+
 The OAuthAuthenticationModule registers now a config section (OAEConfig) in its initialization process. This makes it easy to configure the provider's parameters for Google, Facebook and Amazon external login.
 
 This example tutorial explains how to add Amazon authentication (which has a built-in support in the [OpenAuth](https://nuget.org/packages/DotNetOpenAuth.AspNet) open-library, which is included in this project) to the login widget:
@@ -28,3 +30,5 @@ This example tutorial explains how to add Amazon authentication (which has a bui
 
 1. Click _Yes, Allow_ to grant Sitefinity access the Amazon application.
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AmazonAllowAccess.png)
+
+[< Back home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki)
