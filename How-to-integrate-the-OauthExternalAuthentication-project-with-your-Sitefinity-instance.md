@@ -7,6 +7,7 @@ To use the OauthExternalAuthentication:
 1. In order to ensure version consistency with your Sitefinity instance, add references to the following assemblies from your website's bin folder:  
 Telerik.Sitefinity  
 Telerik.Sitefinity.Model  
+Telerik.Sitefinity.Utilities   
 Telerik.OpenAccess
 
 1. First make sure your solution is saved.  
