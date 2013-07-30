@@ -1,8 +1,13 @@
 > [Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / How to integrate the OauthExternalAuthentication project with your Sitefinity instance
 
+- --
+**Note:**  
+Due to a number of known issues, it's recommended to run the OauthExternalAuthentication project with Sitefinity under IIS and not under the integrated development server (Cassini).
+- --
+ 
 To use the OauthExternalAuthentication:
 
-1. Add the project OauthExternalAuthentication.csproj to your solution next to the SitefinityWebApp project.
+1. Add the project **OauthExternalAuthentication.csproj** to your solution next to the **SitefinityWebApp** project.
 
 1. In order to ensure version consistency with your Sitefinity instance, add references to the following assemblies from your website's bin folder:  
 Telerik.Sitefinity  
@@ -10,18 +15,32 @@ Telerik.Sitefinity.Model
 Telerik.Sitefinity.Utilities   
 Telerik.OpenAccess
 
-1. First make sure your solution is saved.  
-Using NuGet Packages manager (right-click the project in the Solution Explorer and select "Manage NuGetPackages..."), add the following packages to your project (the NuGet packages should be added to **both projects:** OauthExternalAuthentication and SitefinityWebApp):   
-[DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/)   
-[Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/)   
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/ManagePackages.png)  
+1. Make sure your compound solution with both projects is saved.  
+
+1. To open the Package Manager Console window, on Visual Studio's *Tools* menu, select *Library Package Manager* > *Package Manager Console*:  
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%201.png)
+
+1. On the Package Manager Console, select the **OauthExternalAuthentication** project on the *Default project* drop-down.
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%202.png)   
+     
+  Install the [Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/) package by typing the following command in the *Package Manager Console*:    
+```Install-Package Microsoft.AspNet.Membership.OpenAuth```  
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%205.png)   
+
+ Install the [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/) package by typing the following command in the *Package Manager Console*:    
+```Install-Package Microsoft.AspNet.Membership.OpenAuth```  
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%203.png)
+
+1.  On the Package Manager Console, switch to the **SitefinityWebApp** project on the *Default project* drop-down.   
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%207.png)  
+  Repeat the installation of both packages (in the same order) by typing the proper ```Install-Package``` commands.
   
-1. Add a reference to the OauthExternalAuthentication to your SitefinityWebApp project and rebuild the entire solution.
+1. Add a reference to the **OauthExternalAuthentication ** to your **SitefinityWebApp ** project and rebuild the entire solution.
 
 1. On Sitefinity's backend and navigate to *Administration* > *Modules and Services*  
 ![Modules and Services](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs1.png)
 
-1. Click *Install a module*  
+1. Click *Install a module*,   
 ![Install a module](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs2.png)
 
 1. Fill the form as shown below, and click Save:  
