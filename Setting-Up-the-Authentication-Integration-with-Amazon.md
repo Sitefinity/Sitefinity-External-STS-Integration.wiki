@@ -23,7 +23,7 @@ This example tutorial explains how to add Amazon authentication (which has a bui
 
 1. Restart your Sitefinity application.
 
-1. Navigate to Login Page and click on the **Amazon** link:  
+1. Navigate to **Login Page** and click on the *Amazon* link:  
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/LoginForm.png)
 
 1. You will be redirected to Amazon to fill your login credentials.   
