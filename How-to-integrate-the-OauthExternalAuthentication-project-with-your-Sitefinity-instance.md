@@ -37,7 +37,7 @@ Telerik.OpenAccess
   
 1. Add a reference to the **OauthExternalAuthentication** to your **SitefinityWebApp** project and rebuild the entire solution.
 
-1. On Sitefinity's backend and navigate to *Administration* > *Modules and Services*  
+1. On Sitefinity's backend and navigate to *Administration* > *Modules & Services*  
 ![Modules and Services](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs1.png)
 
 1. Click *Install a module*,   
