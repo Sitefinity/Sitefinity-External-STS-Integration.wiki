@@ -28,14 +28,18 @@ To use the OauthExternalAuthentication:
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%205.png)   
 
  Install the [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/) package by typing the following command in the *Package Manager Console*:    
-```Install-Package Microsoft.AspNet.Membership.OpenAuth```  
+```Install-Package DotNetOpenAuth.AspNet```  
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%203.png)
 
 1.  On the Package Manager Console, switch to the **SitefinityWebApp** project on the *Default project* drop-down.   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%207.png)  
   Repeat the installation of both packages (in the same order) by typing the proper ```Install-Package``` commands.
-  
-1. Add a reference to the **OauthExternalAuthentication** to your **SitefinityWebApp** project and rebuild the entire solution.
+
+1. Make sure your **SitefinityWebApp** project has a reference to **Newtonsoft.Json**. Particularly if you're running an upgraded project in which the reference has been removed, by following the steps of the [Upgrading your Sitefinity 6.0 project to the latest version](http://www.sitefinity.com/documentation/documentationarticles/upgrading-your-sitefinity-6.0-project-to-the-latest-version) article.  
+To add the reference, on the *Package Manager Console* select the **SitefinityWebApp** project (similarly to the previous step) and insall the [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json) package by running the command:   
+```Install-Package Newtonsoft.Json```
+
+1. Add a reference to the **OauthExternalAuthentication** to your **SitefinityWebApp** project and build the entire solution.
 
 1. On Sitefinity's backend and navigate to *Administration* > *Modules & Services*  
 ![Modules and Services](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs1.png)
