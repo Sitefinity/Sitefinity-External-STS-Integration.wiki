@@ -35,7 +35,7 @@ Telerik.OpenAccess
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%207.png)  
   Repeat the installation of both packages (in the same order) by typing the proper ```Install-Package``` commands.
   
-1. Add a reference to the **OauthExternalAuthentication ** to your **SitefinityWebApp ** project and rebuild the entire solution.
+1. Add a reference to the **OauthExternalAuthentication** to your **SitefinityWebApp** project and rebuild the entire solution.
 
 1. On Sitefinity's backend and navigate to *Administration* > *Modules and Services*  
 ![Modules and Services](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/AdminModulesServs1.png)
