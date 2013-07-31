@@ -9,11 +9,11 @@ To use the OauthExternalAuthentication:
 
 1. Add the project **OauthExternalAuthentication.csproj** to your solution next to the **SitefinityWebApp** project.
 
-1. In order to ensure version consistency with your Sitefinity instance, add references to the following assemblies from your website's bin folder:  
-Telerik.Sitefinity  
-Telerik.Sitefinity.Model  
-Telerik.Sitefinity.Utilities   
-Telerik.OpenAccess
+1. In order to ensure version consistency with your Sitefinity instance, add references to the following assemblies from your website's bin folder:
+ - Telerik.Sitefinity  
+ - Telerik.Sitefinity.Model  
+ - Telerik.Sitefinity.Utilities   
+ - Telerik.OpenAccess
 
 1. Make sure your compound solution with both projects is saved.  
 
@@ -53,9 +53,9 @@ Telerik.OpenAccess
  In order to set a Facebook application and obtain a relevant ID and secret key, follow the instructions on the [Setting Up The Authentication Integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook/) page.     
 
  Log into Sitefinity's backend with an administrator's account and navigate to *Adminitration* > *Settings* > *Advanced*. Scroll down the tree to *OAE* and fill the relevant parameters:   
-To enable Facebook's login on the sample's widget, fill in your application ID and secret key in their respective fields.  
-To enable Google's login on the sample's widget, check the *Enable Google Plus* checkbox.  
-To enable Amazon's login on the sample's widget, fill in your application ID and secret key in their respective fields.
+ - To enable Facebook's login on the sample's widget, fill in your application ID and secret key in their respective fields (For more information about configuring Facebook's login see [Setting up the authentication integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook)).   
+ - To enable Google's login on the sample's widget, check the *Enable Google Plus* checkbox (For more information about configuring Google's login see [Setting up the authentication integration with Google](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-up-the-authentication-integration-with-Google)).  
+ - To enable Amazon's login on the sample's widget, fill in your application ID and secret key in their respective fields (For more information about configuring Amazon's login see [Setting up the authentication integration with Amazon](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-the-Authentication-Integration-with-Amazon)).
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/OaeSettings.png)
 
 
