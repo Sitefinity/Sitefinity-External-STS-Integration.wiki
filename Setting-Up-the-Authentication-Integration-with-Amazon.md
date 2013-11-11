@@ -6,7 +6,7 @@ This example tutorial explains how to add Amazon authentication (which has a bui
 
 1. Follow the instructions on the [How to integrate the OauthExternalAuthentication project with your Sitefinity instacne](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/How-to-integrate-the-OauthExternalAuthentication-project-with-your-Sitefinity-instacne) page.
 
-1. Navigate to [Amazon Seller Central](https://sellercentral.amazon.com/) and fill in your credentials.
+1. Navigate to [Login with Amazon](http://login.amazon.com/) and sign up for the service with your credentials.
 
 1. Click _Register new application_   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/RegisterAmazonApp.png)
