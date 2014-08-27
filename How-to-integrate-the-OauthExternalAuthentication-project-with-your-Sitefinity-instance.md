@@ -21,19 +21,20 @@ To use the OauthExternalAuthentication:
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%201.png)
 
 1. On the Package Manager Console, select the **OauthExternalAuthentication** project on the *Default project* drop-down.
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%202.png)   
+![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%202.png)      
      
-  Install the [Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/) package by typing the following command in the *Package Manager Console*:    
-```Install-Package Microsoft.AspNet.Membership.OpenAuth```  
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%205.png)   
-
- Install the [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/) package by typing the following command in the *Package Manager Console*:    
+1. Install the [Microsoft.AspNet.Membership.OpenAuth](http://nuget.org/packages/Microsoft.AspNet.Membership.OpenAuth/) package by typing the following command in the *Package Manager Console*:      
+```Install-Package Microsoft.AspNet.Membership.OpenAuth```    
+  
+1. Install the [DotNetOpenAuth.AspNet](http://nuget.org/packages/DotNetOpenAuth.AspNet/) package by typing the following command in the *Package Manager Console*:    
 ```Install-Package DotNetOpenAuth.AspNet```  
-![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%203.png)
+
+1. Install the [DotNetOpenAuth.GoogleOAuth2](http://www.nuget.org/packages/DotNetOpenAuth.GoogleOAuth2/) package by typing the following command in the *Package Manager Console*:      
+```Install-Package DotNetOpenAuth.GoogleOAuth2```    
 
 1.  On the Package Manager Console, switch to the **SitefinityWebApp** project on the *Default project* drop-down.   
 ![](https://raw.github.com/Sitefinity/Sitefinity-External-STS-Integration/master/DocumentationImages/NuGet%20PMC%207.png)  
-  Repeat the installation of both packages (in the same order) by typing the proper ```Install-Package``` commands.
+  Repeat the installation of all 3 packages (in the same order) by typing the proper ```Install-Package``` commands.
 
 1. Make sure your **SitefinityWebApp** project has a reference to **Newtonsoft.Json**. Particularly if you're running an upgraded project in which the reference has been removed, by following the steps of the [Upgrading your Sitefinity 6.0 project to the latest version](http://www.sitefinity.com/documentation/documentationarticles/upgrading-your-sitefinity-6.0-project-to-the-latest-version) article.  
 To add the reference, on the *Package Manager Console* select the **SitefinityWebApp** project (similarly to the previous step) and insall the [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json) package by running the command:   
