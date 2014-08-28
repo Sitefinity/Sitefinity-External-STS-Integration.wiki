@@ -1,8 +1,5 @@
 > [Home](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki) / Troubleshooting, limitations and known issues
 
-Troubleshooting, limitations and known issues
---- 
-
 ### Redirecting to a raw token ###
 **Symptom:**  
 When logging in through an external STS, the user gets redirected to a page with a raw token string, rather than to the site.   
