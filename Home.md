@@ -18,3 +18,5 @@ This wiki contains quick tutorials for integrating the project with Sitefinity a
 * [Setting up the authentication integration with Facebook](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-The-Authentication-Integration-with-Facebook)
 * [Setting up the authentication integration with Google](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-up-the-authentication-integration-with-Google) 
 * [Setting up the authentication integration with Amazon](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Setting-Up-the-Authentication-Integration-with-Amazon) 
+
+For troubleshooting issues see [Troubleshooting, limitations and known issues ](https://github.com/Sitefinity/Sitefinity-External-STS-Integration/wiki/Troubleshooting,-limitations-and-known-issues). 
