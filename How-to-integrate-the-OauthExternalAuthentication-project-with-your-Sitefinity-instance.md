@@ -8,6 +8,7 @@ Due to a number of known issues, it's recommended to run the OauthExternalAuthen
 #### Automatic package restoration
 This project uses NuGet packages and supports automatic package restoration in order to automatically retrieve and add the required references at build time. 
 To use automatic package restoration:
+
 1. Place the **OauthExternalAuthentication** folder (containing the **OauthExternalAuthentication.csproj** project) to the root of your sitefinity website. The folder should be a sibling to the **SitefinityWebApp** project file.
 
 1. Open your Sitefinity solution in Visual Studio.  
