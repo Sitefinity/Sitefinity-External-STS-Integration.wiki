@@ -43,7 +43,7 @@ Some NuGet packages need to be manually restored and installed on the Sitefinity
 1. Install the [DotNetOpenAuth.GoogleOAuth2](http://www.nuget.org/packages/DotNetOpenAuth.GoogleOAuth2/) package by typing the following command in the *Package Manager Console*:      
 ```Install-Package DotNetOpenAuth.GoogleOAuth2```    
 
-1. Make sure your **SitefinityWebApp** project has a reference to **Newtonsoft.Json**. Particularly if you're running an upgraded project in which the reference has been removed, by following the steps of the [Upgrading your Sitefinity 6.0 project to the latest version](http://www.sitefinity.com/documentation/documentationarticles/upgrading-your-sitefinity-6.0-project-to-the-latest-version) article.  
+1. Make sure your **SitefinityWebApp** project has a reference to **Newtonsoft.Json**. Particularly if you're running an upgraded project in which the reference has been removed.  
 To add the reference, on the *Package Manager Console* select the **SitefinityWebApp** project (similarly to the previous step) and insall the [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json) package by running the command:   
 ```Install-Package Newtonsoft.Json```
 
